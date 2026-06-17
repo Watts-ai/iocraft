@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.8.4](https://github.com/ccbrown/iocraft/compare/iocraft-v0.8.3...iocraft-v0.8.4) - 2026-06-17
+
+### Fixed
+
+- *(use_output)* corruption during async delays and stderr.print() not flushing ([#205](https://github.com/ccbrown/iocraft/pull/205))
+
 ## [0.8.3](https://github.com/ccbrown/iocraft/compare/iocraft-v0.8.2...iocraft-v0.8.3) - 2026-05-09
 
 ### Added
